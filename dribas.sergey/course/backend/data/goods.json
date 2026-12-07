@@ -1,0 +1,1035 @@
+[
+  {
+    "id": 1,
+    "name": "Внешний аккумулятор 10000mAh, белый",
+    "price": 1990,
+    "rating": 4.6,
+    "type": "accessories",
+    "color": "white",
+    "popular": 88,
+    "releaseDate": "2024-08-12",
+    "labels": [
+      "hit"
+    ],
+    "description": "Практичный аксессуар для техники: качественные материалы, продуманная эргономика и официальная гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Материал",
+        "value": "силикон / Li-Po"
+      },
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Совместимость",
+        "value": "универсальная"
+      },
+      {
+        "name": "Вес",
+        "value": "60 г"
+      }
+    ],
+    "image": "goods/image_1.png"
+  },
+  {
+    "id": 2,
+    "name": "Внешний аккумулятор 10000mAh, черный",
+    "price": 1990,
+    "rating": 4.6,
+    "type": "accessories",
+    "color": "black",
+    "popular": 84,
+    "releaseDate": "2024-08-12",
+    "labels": [
+      "hit"
+    ],
+    "description": "Практичный аксессуар для техники: качественные материалы, продуманная эргономика и официальная гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Материал",
+        "value": "силикон / Li-Po"
+      },
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Совместимость",
+        "value": "универсальная"
+      },
+      {
+        "name": "Вес",
+        "value": "60 г"
+      }
+    ],
+    "image": "goods/image_2.png"
+  },
+  {
+    "id": 3,
+    "name": "Bluetooth гарнитура, черный",
+    "price": 3490,
+    "rating": 4.4,
+    "type": "headphones",
+    "color": "black",
+    "popular": 61,
+    "releaseDate": "2024-05-20",
+    "labels": [],
+    "description": "Беспроводные наушники с активным шумоподавлением и чистым звучанием. Быстрая зарядка — 10 минут для 3 часов музыки.",
+    "specs": [
+      {
+        "name": "Тип",
+        "value": "внутриканальные TWS"
+      },
+      {
+        "name": "Автономность",
+        "value": "до 9 ч + 27 ч с кейсом"
+      },
+      {
+        "name": "Шумоподавление",
+        "value": "ANC до 25 дБ"
+      },
+      {
+        "name": "Bluetooth",
+        "value": "5.3"
+      }
+    ],
+    "image": "goods/image_3.png"
+  },
+  {
+    "id": 4,
+    "name": "Bluetooth гарнитура, серый",
+    "price": 3490,
+    "rating": 4.4,
+    "type": "headphones",
+    "color": "grey",
+    "popular": 57,
+    "releaseDate": "2024-05-20",
+    "labels": [],
+    "description": "Беспроводные наушники с активным шумоподавлением и чистым звучанием. Быстрая зарядка — 10 минут для 3 часов музыки.",
+    "specs": [
+      {
+        "name": "Тип",
+        "value": "внутриканальные TWS"
+      },
+      {
+        "name": "Автономность",
+        "value": "до 9 ч + 27 ч с кейсом"
+      },
+      {
+        "name": "Шумоподавление",
+        "value": "ANC до 25 дБ"
+      },
+      {
+        "name": "Bluetooth",
+        "value": "5.3"
+      }
+    ],
+    "image": "goods/image_4.png"
+  },
+  {
+    "id": 5,
+    "name": "Беспроводная акустика",
+    "price": 4990,
+    "rating": 3.6,
+    "type": "speakers",
+    "color": "grey",
+    "popular": 45,
+    "releaseDate": "2024-04-02",
+    "labels": [],
+    "description": "Умная колонка с голосовым ассистентом: музыка, погода, управление умным домом и ответы на любые вопросы.",
+    "specs": [
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Микрофон",
+        "value": "есть"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "name": "Голосовой ассистент",
+        "value": "Алиса"
+      }
+    ],
+    "image": "goods/image_5.png"
+  },
+  {
+    "id": 6,
+    "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ фиолетовый",
+    "price": 43999,
+    "rating": 4.2,
+    "type": "smartphone",
+    "color": "purple",
+    "popular": 96,
+    "releaseDate": "2026-10-28",
+    "labels": [
+      "new",
+      "hit"
+    ],
+    "description": "Смартфон с ярким AMOLED-экраном, быстрой зарядкой и камерой с искусственным интеллектом. Официальная гарантия, защита от воды и ударов.",
+    "specs": [
+      {
+        "name": "Экран",
+        "value": "6.6\" AMOLED 120 Гц"
+      },
+      {
+        "name": "Процессор",
+        "value": "Exynos 1580, 8 ядер"
+      },
+      {
+        "name": "Память",
+        "value": "256 ГБ"
+      },
+      {
+        "name": "Аккумулятор",
+        "value": "5000 мА·ч"
+      }
+    ],
+    "image": "goods/image_6.png"
+  },
+  {
+    "id": 7,
+    "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ черный",
+    "price": 43999,
+    "rating": 4.2,
+    "type": "smartphone",
+    "color": "black",
+    "popular": 93,
+    "releaseDate": "2026-10-28",
+    "labels": [
+      "new",
+      "hit"
+    ],
+    "description": "Смартфон с ярким AMOLED-экраном, быстрой зарядкой и камерой с искусственным интеллектом. Официальная гарантия, защита от воды и ударов.",
+    "specs": [
+      {
+        "name": "Экран",
+        "value": "6.6\" AMOLED 120 Гц"
+      },
+      {
+        "name": "Процессор",
+        "value": "Exynos 1580, 8 ядер"
+      },
+      {
+        "name": "Память",
+        "value": "256 ГБ"
+      },
+      {
+        "name": "Аккумулятор",
+        "value": "5000 мА·ч"
+      }
+    ],
+    "image": "goods/image_7.png"
+  },
+  {
+    "id": 8,
+    "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ белый",
+    "price": 43999,
+    "rating": 4.2,
+    "type": "smartphone",
+    "color": "white",
+    "popular": 90,
+    "releaseDate": "2026-10-28",
+    "labels": [
+      "new"
+    ],
+    "description": "Смартфон с ярким AMOLED-экраном, быстрой зарядкой и камерой с искусственным интеллектом. Официальная гарантия, защита от воды и ударов.",
+    "specs": [
+      {
+        "name": "Экран",
+        "value": "6.6\" AMOLED 120 Гц"
+      },
+      {
+        "name": "Процессор",
+        "value": "Exynos 1580, 8 ядер"
+      },
+      {
+        "name": "Память",
+        "value": "256 ГБ"
+      },
+      {
+        "name": "Аккумулятор",
+        "value": "5000 мА·ч"
+      }
+    ],
+    "image": "goods/image_8.png"
+  },
+  {
+    "id": 9,
+    "name": "Часы с GPS трекером Geozon Active черные (G-W03PNK)",
+    "price": 2000,
+    "rating": 4.8,
+    "type": "smartwatch",
+    "color": "black",
+    "popular": 92,
+    "releaseDate": "2026-11-18",
+    "labels": [
+      "new",
+      "hit"
+    ],
+    "description": "Часы с GPS-трекером и мониторингом пульса: маршруты, тренировки и уведомления прямо на запястье. До двух недель без подзарядки.",
+    "specs": [
+      {
+        "name": "Экран",
+        "value": "1.43\" AMOLED"
+      },
+      {
+        "name": "Автономность",
+        "value": "до 14 дней"
+      },
+      {
+        "name": "Защита",
+        "value": "IP68"
+      },
+      {
+        "name": "GPS",
+        "value": "есть"
+      }
+    ],
+    "image": "goods/image_9.png"
+  },
+  {
+    "id": 10,
+    "name": "Часы с GPS трекером Geozon Active синие (G-W03PNK)",
+    "price": 2000,
+    "rating": 4.8,
+    "type": "smartwatch",
+    "color": "blue",
+    "popular": 89,
+    "releaseDate": "2026-11-18",
+    "labels": [
+      "new",
+      "hit"
+    ],
+    "description": "Часы с GPS-трекером и мониторингом пульса: маршруты, тренировки и уведомления прямо на запястье. До двух недель без подзарядки.",
+    "specs": [
+      {
+        "name": "Экран",
+        "value": "1.43\" AMOLED"
+      },
+      {
+        "name": "Автономность",
+        "value": "до 14 дней"
+      },
+      {
+        "name": "Защита",
+        "value": "IP68"
+      },
+      {
+        "name": "GPS",
+        "value": "есть"
+      }
+    ],
+    "image": "goods/image_10.png"
+  },
+  {
+    "id": 11,
+    "name": "Фитнес-браслет HUAWEI Band 8 (ASK-B19) зеленый",
+    "price": 2299,
+    "rating": 4.8,
+    "type": "bracelet",
+    "color": "green",
+    "popular": 79,
+    "releaseDate": "2024-09-05",
+    "labels": [
+      "hit"
+    ],
+    "description": "Легкий фитнес-браслет с AMOLED-экраном и датчиками здоровья: пульс, SpO2, сон и более 100 режимов тренировок.",
+    "specs": [
+      {
+        "name": "Экран",
+        "value": "1.47\" AMOLED"
+      },
+      {
+        "name": "Автономность",
+        "value": "до 14 дней"
+      },
+      {
+        "name": "Датчики",
+        "value": "пульс, SpO2"
+      },
+      {
+        "name": "Защита",
+        "value": "5 ATM"
+      }
+    ],
+    "image": "goods/image_11.png"
+  },
+  {
+    "id": 12,
+    "name": "Фитнес-браслет HUAWEI Band 8 (ASK-B19) черный",
+    "price": 2299,
+    "rating": 4.8,
+    "type": "bracelet",
+    "color": "black",
+    "popular": 77,
+    "releaseDate": "2024-09-05",
+    "labels": [
+      "hit"
+    ],
+    "description": "Легкий фитнес-браслет с AMOLED-экраном и датчиками здоровья: пульс, SpO2, сон и более 100 режимов тренировок.",
+    "specs": [
+      {
+        "name": "Экран",
+        "value": "1.47\" AMOLED"
+      },
+      {
+        "name": "Автономность",
+        "value": "до 14 дней"
+      },
+      {
+        "name": "Датчики",
+        "value": "пульс, SpO2"
+      },
+      {
+        "name": "Защита",
+        "value": "5 ATM"
+      }
+    ],
+    "image": "goods/image_12.png"
+  },
+  {
+    "id": 13,
+    "name": "Наушники True Wireless HUAWEI FreeBuds SE 2 T0016 белые",
+    "price": 3990,
+    "rating": 4.7,
+    "type": "headphones",
+    "color": "white",
+    "popular": 82,
+    "releaseDate": "2025-03-14",
+    "labels": [
+      "hit"
+    ],
+    "description": "Беспроводные наушники с активным шумоподавлением и чистым звучанием. Быстрая зарядка — 10 минут для 3 часов музыки.",
+    "specs": [
+      {
+        "name": "Тип",
+        "value": "внутриканальные TWS"
+      },
+      {
+        "name": "Автономность",
+        "value": "до 9 ч + 27 ч с кейсом"
+      },
+      {
+        "name": "Шумоподавление",
+        "value": "ANC до 25 дБ"
+      },
+      {
+        "name": "Bluetooth",
+        "value": "5.3"
+      }
+    ],
+    "image": "goods/image_13.png"
+  },
+  {
+    "id": 14,
+    "name": "Наушники True Wireless HUAWEI FreeBuds SE 2 T0016 синие",
+    "price": 3990,
+    "rating": 4.7,
+    "type": "headphones",
+    "color": "blue",
+    "popular": 74,
+    "releaseDate": "2025-03-14",
+    "labels": [],
+    "description": "Беспроводные наушники с активным шумоподавлением и чистым звучанием. Быстрая зарядка — 10 минут для 3 часов музыки.",
+    "specs": [
+      {
+        "name": "Тип",
+        "value": "внутриканальные TWS"
+      },
+      {
+        "name": "Автономность",
+        "value": "до 9 ч + 27 ч с кейсом"
+      },
+      {
+        "name": "Шумоподавление",
+        "value": "ANC до 25 дБ"
+      },
+      {
+        "name": "Bluetooth",
+        "value": "5.3"
+      }
+    ],
+    "image": "goods/image_14.png"
+  },
+  {
+    "id": 15,
+    "name": "Наушники True Wireless HUAWEI FreeBuds SE 2 T0016 черные",
+    "price": 3990,
+    "rating": 4.7,
+    "type": "headphones",
+    "color": "black",
+    "popular": 71,
+    "releaseDate": "2025-03-14",
+    "labels": [],
+    "description": "Беспроводные наушники с активным шумоподавлением и чистым звучанием. Быстрая зарядка — 10 минут для 3 часов музыки.",
+    "specs": [
+      {
+        "name": "Тип",
+        "value": "внутриканальные TWS"
+      },
+      {
+        "name": "Автономность",
+        "value": "до 9 ч + 27 ч с кейсом"
+      },
+      {
+        "name": "Шумоподавление",
+        "value": "ANC до 25 дБ"
+      },
+      {
+        "name": "Bluetooth",
+        "value": "5.3"
+      }
+    ],
+    "image": "goods/image_15.png"
+  },
+  {
+    "id": 16,
+    "name": "Видеокамера для блогера DJI Action 2 Dual-Screen Combo",
+    "price": 31990,
+    "rating": 4.9,
+    "type": "gadgets",
+    "color": "black",
+    "popular": 87,
+    "releaseDate": "2026-11-05",
+    "labels": [
+      "new"
+    ],
+    "description": "Компактный умный гаджет для работы и творчества: подключение по USB Type-C, поддержка мобильных устройств, гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Подключение",
+        "value": "USB Type-C"
+      },
+      {
+        "name": "Совместимость",
+        "value": "iOS, Android"
+      },
+      {
+        "name": "Вес",
+        "value": "150 г"
+      }
+    ],
+    "image": "goods/image_16.png"
+  },
+  {
+    "id": 17,
+    "name": "Микрофон Barn&Hollis LM01С с разъемом Type-C",
+    "price": 5990,
+    "rating": 4.5,
+    "type": "gadgets",
+    "color": "black",
+    "popular": 63,
+    "releaseDate": "2025-06-21",
+    "labels": [],
+    "description": "Компактный умный гаджет для работы и творчества: подключение по USB Type-C, поддержка мобильных устройств, гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Подключение",
+        "value": "USB Type-C"
+      },
+      {
+        "name": "Совместимость",
+        "value": "iOS, Android"
+      },
+      {
+        "name": "Вес",
+        "value": "150 г"
+      }
+    ],
+    "image": "goods/image_17.png"
+  },
+  {
+    "id": 18,
+    "name": "Чехол-подвеска Red Line для Airtag силиконовый с карабином, красный",
+    "price": 990,
+    "rating": 4.3,
+    "type": "accessories",
+    "color": "red",
+    "popular": 52,
+    "releaseDate": "2024-07-03",
+    "labels": [],
+    "description": "Практичный аксессуар для техники: качественные материалы, продуманная эргономика и официальная гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Материал",
+        "value": "силикон / Li-Po"
+      },
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Совместимость",
+        "value": "универсальная"
+      },
+      {
+        "name": "Вес",
+        "value": "60 г"
+      }
+    ],
+    "image": "goods/image_18.png"
+  },
+  {
+    "id": 19,
+    "name": "Чехол-подвеска Red Line для Airtag силиконовый с карабином, белый",
+    "price": 990,
+    "rating": 4.3,
+    "type": "accessories",
+    "color": "white",
+    "popular": 48,
+    "releaseDate": "2024-07-03",
+    "labels": [],
+    "description": "Практичный аксессуар для техники: качественные материалы, продуманная эргономика и официальная гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Материал",
+        "value": "силикон / Li-Po"
+      },
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Совместимость",
+        "value": "универсальная"
+      },
+      {
+        "name": "Вес",
+        "value": "60 г"
+      }
+    ],
+    "image": "goods/image_19.png"
+  },
+  {
+    "id": 20,
+    "name": "Чехол-подвеска Red Line для Airtag силиконовый с карабином, серый",
+    "price": 990,
+    "rating": 4.3,
+    "type": "accessories",
+    "color": "grey",
+    "popular": 46,
+    "releaseDate": "2024-07-03",
+    "labels": [],
+    "description": "Практичный аксессуар для техники: качественные материалы, продуманная эргономика и официальная гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Материал",
+        "value": "силикон / Li-Po"
+      },
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Совместимость",
+        "value": "универсальная"
+      },
+      {
+        "name": "Вес",
+        "value": "60 г"
+      }
+    ],
+    "image": "goods/image_20.png"
+  },
+  {
+    "id": 21,
+    "name": "Чехол-подвеска Red Line для Airtag силиконовый с карабином, желтый",
+    "price": 990,
+    "rating": 4.3,
+    "type": "accessories",
+    "color": "yellow",
+    "popular": 41,
+    "releaseDate": "2024-07-03",
+    "labels": [],
+    "description": "Практичный аксессуар для техники: качественные материалы, продуманная эргономика и официальная гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Материал",
+        "value": "силикон / Li-Po"
+      },
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Совместимость",
+        "value": "универсальная"
+      },
+      {
+        "name": "Вес",
+        "value": "60 г"
+      }
+    ],
+    "image": "goods/image_21.png"
+  },
+  {
+    "id": 22,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, серая",
+    "price": 4990,
+    "rating": 4.8,
+    "type": "speakers",
+    "color": "grey",
+    "popular": 85,
+    "releaseDate": "2025-01-30",
+    "labels": [
+      "hit"
+    ],
+    "description": "Умная колонка с голосовым ассистентом: музыка, погода, управление умным домом и ответы на любые вопросы.",
+    "specs": [
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Микрофон",
+        "value": "есть"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "name": "Голосовой ассистент",
+        "value": "Алиса"
+      }
+    ],
+    "image": "goods/image_22.png"
+  },
+  {
+    "id": 23,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, голубая",
+    "price": 4990,
+    "rating": 4.8,
+    "type": "speakers",
+    "color": "lightblue",
+    "popular": 81,
+    "releaseDate": "2026-10-15",
+    "labels": [
+      "new"
+    ],
+    "description": "Умная колонка с голосовым ассистентом: музыка, погода, управление умным домом и ответы на любые вопросы.",
+    "specs": [
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Микрофон",
+        "value": "есть"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "name": "Голосовой ассистент",
+        "value": "Алиса"
+      }
+    ],
+    "image": "goods/image_23.png"
+  },
+  {
+    "id": 24,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, бежевая",
+    "price": 4990,
+    "rating": 4.8,
+    "type": "speakers",
+    "color": "beige",
+    "popular": 78,
+    "releaseDate": "2026-10-15",
+    "labels": [
+      "new"
+    ],
+    "description": "Умная колонка с голосовым ассистентом: музыка, погода, управление умным домом и ответы на любые вопросы.",
+    "specs": [
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Микрофон",
+        "value": "есть"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "name": "Голосовой ассистент",
+        "value": "Алиса"
+      }
+    ],
+    "image": "goods/image_24.png"
+  },
+  {
+    "id": 25,
+    "name": "Умная лампа Rubetek RL-3105",
+    "price": 1290,
+    "rating": 4.5,
+    "type": "gadgets",
+    "color": "white",
+    "popular": 55,
+    "releaseDate": "2024-11-11",
+    "labels": [],
+    "description": "Компактный умный гаджет для работы и творчества: подключение по USB Type-C, поддержка мобильных устройств, гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Подключение",
+        "value": "USB Type-C"
+      },
+      {
+        "name": "Совместимость",
+        "value": "iOS, Android"
+      },
+      {
+        "name": "Вес",
+        "value": "150 г"
+      }
+    ],
+    "image": "goods/image_25.png"
+  },
+  {
+    "id": 26,
+    "name": "Аппаратный ключ аутентификации Yubico YubiKey 5 NFC",
+    "price": 10590,
+    "rating": 5.0,
+    "type": "gadgets",
+    "color": "black",
+    "popular": 94,
+    "releaseDate": "2024-12-19",
+    "labels": [
+      "hit"
+    ],
+    "description": "Компактный умный гаджет для работы и творчества: подключение по USB Type-C, поддержка мобильных устройств, гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Подключение",
+        "value": "USB Type-C"
+      },
+      {
+        "name": "Совместимость",
+        "value": "iOS, Android"
+      },
+      {
+        "name": "Вес",
+        "value": "150 г"
+      }
+    ],
+    "image": "goods/image_26.png"
+  },
+  {
+    "id": 27,
+    "name": "Аппаратный криптокошелек Safepal S1 Pro Hardware Wallet",
+    "price": 8990,
+    "rating": 4.6,
+    "type": "gadgets",
+    "color": "black",
+    "popular": 68,
+    "releaseDate": "2025-08-07",
+    "labels": [],
+    "description": "Компактный умный гаджет для работы и творчества: подключение по USB Type-C, поддержка мобильных устройств, гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Подключение",
+        "value": "USB Type-C"
+      },
+      {
+        "name": "Совместимость",
+        "value": "iOS, Android"
+      },
+      {
+        "name": "Вес",
+        "value": "150 г"
+      }
+    ],
+    "image": "goods/image_27.png"
+  },
+  {
+    "id": 28,
+    "name": "Очки виртуальной реальности Luazon home VR 2, смартфоны до 6,5\"",
+    "price": 7990,
+    "rating": 4.1,
+    "type": "vr",
+    "color": "white",
+    "popular": 59,
+    "releaseDate": "2024-10-01",
+    "labels": [],
+    "description": "Гарнитура виртуальной реальности: игры, кино и фитнес без проводов и смартфона. Широкое поле зрения и плавные 120 Гц.",
+    "specs": [
+      {
+        "name": "Разрешение",
+        "value": "1832×1920 на глаз"
+      },
+      {
+        "name": "Обновление",
+        "value": "120 Гц"
+      },
+      {
+        "name": "Память",
+        "value": "128 ГБ"
+      },
+      {
+        "name": "Трекинг",
+        "value": "6DoF"
+      }
+    ],
+    "image": "goods/image_28.png"
+  },
+  {
+    "id": 29,
+    "name": "Шлем виртуальной реальности Oculus Quest 2 128GB",
+    "price": 29990,
+    "rating": 4.8,
+    "type": "vr",
+    "color": "white",
+    "popular": 98,
+    "releaseDate": "2026-11-22",
+    "labels": [
+      "new",
+      "hit"
+    ],
+    "description": "Гарнитура виртуальной реальности: игры, кино и фитнес без проводов и смартфона. Широкое поле зрения и плавные 120 Гц.",
+    "specs": [
+      {
+        "name": "Разрешение",
+        "value": "1832×1920 на глаз"
+      },
+      {
+        "name": "Обновление",
+        "value": "120 Гц"
+      },
+      {
+        "name": "Память",
+        "value": "128 ГБ"
+      },
+      {
+        "name": "Трекинг",
+        "value": "6DoF"
+      }
+    ],
+    "image": "goods/image_29.png"
+  },
+  {
+    "id": 30,
+    "name": "Умный чемодан-скутер Airwheel SE3 серый",
+    "price": 54990,
+    "rating": 4.4,
+    "type": "transport",
+    "color": "grey",
+    "popular": 73,
+    "releaseDate": "2026-09-30",
+    "labels": [
+      "new"
+    ],
+    "description": "Умный чемодан-скутер: добирайтесь до гейта аэропорта весело и быстро. Съемная батарея и багажное отделение 20 литров.",
+    "specs": [
+      {
+        "name": "Скорость",
+        "value": "до 13 км/ч"
+      },
+      {
+        "name": "Пробег",
+        "value": "до 20 км"
+      },
+      {
+        "name": "Вес",
+        "value": "9.6 кг"
+      },
+      {
+        "name": "Багаж",
+        "value": "20 л"
+      }
+    ],
+    "image": "goods/image_30.png"
+  },
+  {
+    "id": 31,
+    "name": "Умный чемодан-скутер Airwheel SE3 черный",
+    "price": 54990,
+    "rating": 4.4,
+    "type": "transport",
+    "color": "black",
+    "popular": 70,
+    "releaseDate": "2026-09-30",
+    "labels": [
+      "new"
+    ],
+    "description": "Умный чемодан-скутер: добирайтесь до гейта аэропорта весело и быстро. Съемная батарея и багажное отделение 20 литров.",
+    "specs": [
+      {
+        "name": "Скорость",
+        "value": "до 13 км/ч"
+      },
+      {
+        "name": "Пробег",
+        "value": "до 20 км"
+      },
+      {
+        "name": "Вес",
+        "value": "9.6 кг"
+      },
+      {
+        "name": "Багаж",
+        "value": "20 л"
+      }
+    ],
+    "image": "goods/image_31.png"
+  },
+  {
+    "id": 32,
+    "name": "Дыхательный тренажер O2in Pro Violet",
+    "price": 4990,
+    "rating": 4.2,
+    "type": "gadgets",
+    "color": "purple",
+    "popular": 43,
+    "releaseDate": "2024-06-16",
+    "labels": [],
+    "description": "Компактный умный гаджет для работы и творчества: подключение по USB Type-C, поддержка мобильных устройств, гарантия 1 год.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Подключение",
+        "value": "USB Type-C"
+      },
+      {
+        "name": "Совместимость",
+        "value": "iOS, Android"
+      },
+      {
+        "name": "Вес",
+        "value": "150 г"
+      }
+    ],
+    "image": "goods/image_32.png"
+  }
+]

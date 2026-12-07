@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "no": 971562,
+    "date": "2026-12-02T15:23:02.151Z",
+    "itemsCount": 11,
+    "total": 93899,
+    "email": "serdribas@gmail.com",
+    "phone": "+79141376149",
+    "deliveryType": "Доставка",
+    "address": "Погодаева 52",
+    "payment": "По карте",
+    "packaging": false,
+    "items": [
+      {
+        "id": 23,
+        "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, голубая",
+        "price": 4990,
+        "qty": 10
+      },
+      {
+        "id": 8,
+        "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ белый",
+        "price": 43999,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "no": 627933,
+    "date": "2026-12-02T15:30:26.802Z",
+    "itemsCount": 15,
+    "total": 32850,
+    "email": "serdribas@gmail.com",
+    "phone": "7788888",
+    "deliveryType": "Самовывоз",
+    "address": "",
+    "payment": "По карте",
+    "packaging": false,
+    "items": [
+      {
+        "id": 2,
+        "name": "Внешний аккумулятор 10000mAh, черный",
+        "price": 1990,
+        "qty": 14
+      },
+      {
+        "id": 24,
+        "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, бежевая",
+        "price": 4990,
+        "qty": 1
+      }
+    ]
+  }
+]

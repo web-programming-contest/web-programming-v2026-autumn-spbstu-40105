@@ -1,0 +1,21 @@
+/**
+ * ESLint (flat config) для бекенда: CommonJS, Node-окружение.
+ * Запуск: npm run lint
+ */
+const js = require('@eslint/js');
+const globals = require('globals');
+
+module.exports = [
+  js.configs.recommended,
+  {
+    languageOptions: {
+      ecmaVersion: 2022,
+      sourceType: 'commonjs',
+      globals: { ...globals.node }
+    },
+    rules: {}
+  },
+  {
+    ignores: ['node_modules/**']
+  }
+];
