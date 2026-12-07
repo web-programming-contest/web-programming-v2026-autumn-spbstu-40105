@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Кастомное подчёркивание текста</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <h1 class="page-title">Кастомное подчёркивание</h1>
+      <article class="text">
+        <p>
+          Эта страница показывает, как можно
+          <span class="custom-underline">подчеркнуть слова</span>
+          без свойства <code>text-decoration</code>. Линия под текстом рисуется
+          другими CSS-свойствами, а выглядит как
+          <span class="custom-underline">обычное подчёркивание</span>.
+        </p>
+        <p>
+          Каждое выделенное слово или фраза обёрнуты в элемент
+          <code>span</code> с классом
+          <span class="custom-underline">custom-underline</span>. Остальной
+          текст остаётся без подчёркивания.
+        </p>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+:root {
+  --text-color: #222;
+  --line-color: currentcolor;
+  --line-thickness: 1px;
+  --line-offset: 2px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: #fff;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.page-title {
+  margin: 0 0 16px;
+  font-size: 28px;
+}
+
+.text p {
+  margin: 0 0 16px;
+  overflow-wrap: anywhere;
+}
+
+code {
+  padding: 0 4px;
+  font-family: monospace;
+  background-color: #f2f2f2;
+  border-radius: 3px;
+}
+
+/* Подчёркивание без text-decoration: линия — это нижняя граница строки. */
+.custom-underline {
+  text-decoration: none;
+  border-bottom: var(--line-thickness) solid var(--line-color);
+  padding-bottom: var(--line-offset);
+}
