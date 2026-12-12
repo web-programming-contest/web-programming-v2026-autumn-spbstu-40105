@@ -1,0 +1,1314 @@
+[
+  {
+    "id": 1,
+    "name": "Умный робот-друг Red solution Reddy Air",
+    "price": 27990,
+    "rating": 4.6,
+    "popularity": 410,
+    "type": "Умный дом",
+    "color": "Белый",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-08-20",
+    "image": "/images/goods/reddy.jpg",
+    "description": "Интерактивный робот-компаньон с камерой и голосовым управлением: присмотрит за домом, развлечёт детей и напомнит о делах.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Камера",
+        "value": "2 Мп, ночной режим"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi 2.4 ГГц, Bluetooth 5.0"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 4 ч"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Часы с GPS трекером Geozon Active Pink (G-W03PNK)",
+    "price": 2000,
+    "rating": 4.8,
+    "popularity": 980,
+    "type": "Умные часы",
+    "color": "Розовый",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-08-17",
+    "image": "/images/goods/geozon-pink.jpg",
+    "description": "Детские часы с GPS-трекером, кнопкой SOS и голосовой связью — родители всегда знают, где ребёнок.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "1.44\""
+      },
+      {
+        "name": "Навигация",
+        "value": "GPS, LBS, Wi-Fi"
+      },
+      {
+        "name": "Аккумулятор",
+        "value": "600 мА·ч"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Смарт-часы Samsung Galaxy Watch4 40mm Black (SM-R860N)",
+    "price": 15199,
+    "rating": 4.0,
+    "popularity": 1320,
+    "type": "Умные часы",
+    "color": "Черный",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-08-14",
+    "image": "/images/goods/watch4.jpg",
+    "description": "Стильные смарт-часы с измерением пульса, ЭКГ и анализом состава тела, совместимы с Android.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "1.2\" Super AMOLED, 396x396 Пикс"
+      },
+      {
+        "name": "Защита",
+        "value": "IP68, 5 ATM"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 40 ч"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Смартфон Apple iPhone 15 256 ГБ розовый",
+    "price": 102099,
+    "rating": 5.0,
+    "popularity": 2410,
+    "type": "Смартфоны",
+    "color": "Розовый",
+    "isNew": true,
+    "isHit": true,
+    "createdAt": "2024-08-11",
+    "image": "/images/goods/iphone15-pink.jpg",
+    "description": "iPhone 15 с Dynamic Island, камерой 48 Мп и разъёмом USB-C в корпусе из прочного стекла с матовой отделкой.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "6.1\"/2556x1179 Пикс"
+      },
+      {
+        "name": "Процессор",
+        "value": "Apple A16 Bionic, 6 ядер"
+      },
+      {
+        "name": "Память",
+        "value": "256 ГБ"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Шлем виртуальной реальности Pico 4 128GB (PC4-128)",
+    "price": 49990,
+    "rating": 4.8,
+    "popularity": 1980,
+    "type": "Очки виртуальной реальности",
+    "color": "Белый",
+    "isNew": false,
+    "isHit": true,
+    "createdAt": "2024-06-29",
+    "image": "/images/goods/pico4.jpg",
+    "description": "Автономный VR-шлем с панкейк-линзами и разрешением 4K+: игры, фильмы и фитнес без проводов и компьютера.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "2x2.56\"/2160x2160 Пикс на глаз"
+      },
+      {
+        "name": "Процессор",
+        "value": "Qualcomm Snapdragon XR2"
+      },
+      {
+        "name": "Память",
+        "value": "128 ГБ"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, розовая",
+    "price": 4990,
+    "rating": 3.6,
+    "popularity": 3150,
+    "type": "Портативная акустика",
+    "color": "Розовый",
+    "isNew": false,
+    "isHit": true,
+    "createdAt": "2024-06-26",
+    "image": "/images/goods/station-pink.jpg",
+    "description": "Компактная колонка с Алисой: включит музыку, расскажет новости и поможет управлять умным домом.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth 5.0"
+      },
+      {
+        "name": "Голосовой помощник",
+        "value": "Алиса на YaGPT"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Аппаратный ключ аутентификации Yubico YubiKey Security Key NFC USB-A",
+    "price": 10590,
+    "rating": 5.0,
+    "popularity": 1750,
+    "type": "Безопасность",
+    "color": "Синий",
+    "isNew": false,
+    "isHit": true,
+    "createdAt": "2024-06-23",
+    "image": "/images/goods/yubikey-blue.jpg",
+    "description": "Аппаратный ключ для двухфакторной аутентификации по стандартам FIDO2 и U2F — защита аккаунтов от фишинга.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Интерфейс",
+        "value": "USB-A, NFC"
+      },
+      {
+        "name": "Протоколы",
+        "value": "FIDO2, U2F"
+      },
+      {
+        "name": "Защита",
+        "value": "IP68"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Фитнес-браслет HUAWEI Band 8 (ASK-B19) розовый",
+    "price": 2299,
+    "rating": 4.5,
+    "popularity": 1210,
+    "type": "Фитнес браслеты",
+    "color": "Розовый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-06-20",
+    "image": "/images/goods/band8-pink.jpg",
+    "description": "Лёгкий фитнес-браслет с AMOLED-экраном, мониторингом сна и пульса и более чем 100 режимами тренировок.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "1.47\" AMOLED, 194x368 Пикс"
+      },
+      {
+        "name": "Защита",
+        "value": "5 ATM"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 14 дней"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ розовый",
+    "price": 43999,
+    "rating": 4.2,
+    "popularity": 890,
+    "type": "Смартфоны",
+    "color": "Розовый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-06-17",
+    "image": "/images/goods/a55-pink.jpg",
+    "description": "Смартфон с ярким Super AMOLED-экраном 120 Гц, тройной камерой 50 Мп и защитой IP67.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "6.6\"/2340x1080 Пикс"
+      },
+      {
+        "name": "Процессор",
+        "value": "Samsung Exynos 1480, 8 ядер"
+      },
+      {
+        "name": "Память",
+        "value": "256 ГБ"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, красная",
+    "price": 4990,
+    "rating": 4.7,
+    "popularity": 1400,
+    "type": "Портативная акустика",
+    "color": "Красный",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-06-14",
+    "image": "/images/goods/station-red.jpg",
+    "description": "Компактная колонка с Алисой: включит музыку, расскажет новости и поможет управлять умным домом.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth 5.0"
+      },
+      {
+        "name": "Голосовой помощник",
+        "value": "Алиса на YaGPT"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, фиолетовая",
+    "price": 4990,
+    "rating": 4.6,
+    "popularity": 1100,
+    "type": "Портативная акустика",
+    "color": "Фиолетовый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-06-11",
+    "image": "/images/goods/station-violet.jpg",
+    "description": "Компактная колонка с Алисой: включит музыку, расскажет новости и поможет управлять умным домом.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth 5.0"
+      },
+      {
+        "name": "Голосовой помощник",
+        "value": "Алиса на YaGPT"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, бирюзовая",
+    "price": 4990,
+    "rating": 4.8,
+    "popularity": 950,
+    "type": "Портативная акустика",
+    "color": "Голубой",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-07-18",
+    "image": "/images/goods/station-turquoise.jpg",
+    "description": "Компактная колонка с Алисой: включит музыку, расскажет новости и поможет управлять умным домом.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth 5.0"
+      },
+      {
+        "name": "Голосовой помощник",
+        "value": "Алиса на YaGPT"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, желтая",
+    "price": 4990,
+    "rating": 4.5,
+    "popularity": 870,
+    "type": "Портативная акустика",
+    "color": "Желтый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-06-05",
+    "image": "/images/goods/station-yellow.jpg",
+    "description": "Компактная колонка с Алисой: включит музыку, расскажет новости и поможет управлять умным домом.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth 5.0"
+      },
+      {
+        "name": "Голосовой помощник",
+        "value": "Алиса на YaGPT"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, бежевая",
+    "price": 4990,
+    "rating": 4.4,
+    "popularity": 640,
+    "type": "Портативная акустика",
+    "color": "Бежевый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-06-02",
+    "image": "/images/goods/station-beige.jpg",
+    "description": "Компактная колонка с Алисой: включит музыку, расскажет новости и поможет управлять умным домом.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth 5.0"
+      },
+      {
+        "name": "Голосовой помощник",
+        "value": "Алиса на YaGPT"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ фиолетовый",
+    "price": 43999,
+    "rating": 4.3,
+    "popularity": 760,
+    "type": "Смартфоны",
+    "color": "Фиолетовый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-05-30",
+    "image": "/images/goods/a55-violet.jpg",
+    "description": "Смартфон с ярким Super AMOLED-экраном 120 Гц, тройной камерой 50 Мп и защитой IP67.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "6.6\"/2340x1080 Пикс"
+      },
+      {
+        "name": "Процессор",
+        "value": "Samsung Exynos 1480, 8 ядер"
+      },
+      {
+        "name": "Память",
+        "value": "256 ГБ"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ черный",
+    "price": 42999,
+    "rating": 4.4,
+    "popularity": 1380,
+    "type": "Смартфоны",
+    "color": "Черный",
+    "isNew": false,
+    "isHit": true,
+    "createdAt": "2024-05-27",
+    "image": "/images/goods/a55-black.jpg",
+    "description": "Смартфон с ярким Super AMOLED-экраном 120 Гц, тройной камерой 50 Мп и защитой IP67.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "6.6\"/2340x1080 Пикс"
+      },
+      {
+        "name": "Процессор",
+        "value": "Samsung Exynos 1480, 8 ядер"
+      },
+      {
+        "name": "Память",
+        "value": "256 ГБ"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ белый",
+    "price": 43499,
+    "rating": 4.1,
+    "popularity": 520,
+    "type": "Смартфоны",
+    "color": "Белый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-05-24",
+    "image": "/images/goods/a55-white.jpg",
+    "description": "Смартфон с ярким Super AMOLED-экраном 120 Гц, тройной камерой 50 Мп и защитой IP67.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "6.6\"/2340x1080 Пикс"
+      },
+      {
+        "name": "Процессор",
+        "value": "Samsung Exynos 1480, 8 ядер"
+      },
+      {
+        "name": "Память",
+        "value": "256 ГБ"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Часы с GPS трекером Geozon Active черные (G-W03BLK)",
+    "price": 2190,
+    "rating": 4.6,
+    "popularity": 610,
+    "type": "Умные часы",
+    "color": "Черный",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-05-21",
+    "image": "/images/goods/geozon-black.jpg",
+    "description": "Детские часы с GPS-трекером, кнопкой SOS и голосовой связью — родители всегда знают, где ребёнок.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "1.44\""
+      },
+      {
+        "name": "Навигация",
+        "value": "GPS, LBS, Wi-Fi"
+      },
+      {
+        "name": "Аккумулятор",
+        "value": "600 мА·ч"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Часы с GPS трекером Geozon Active синие (G-W03BLU)",
+    "price": 2190,
+    "rating": 4.7,
+    "popularity": 590,
+    "type": "Умные часы",
+    "color": "Синий",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-05-18",
+    "image": "/images/goods/geozon-blue.jpg",
+    "description": "Детские часы с GPS-трекером, кнопкой SOS и голосовой связью — родители всегда знают, где ребёнок.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "1.44\""
+      },
+      {
+        "name": "Навигация",
+        "value": "GPS, LBS, Wi-Fi"
+      },
+      {
+        "name": "Аккумулятор",
+        "value": "600 мА·ч"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Фитнес-браслет HUAWEI Band 8 (ASK-B19) зеленый",
+    "price": 2299,
+    "rating": 4.6,
+    "popularity": 930,
+    "type": "Фитнес браслеты",
+    "color": "Зеленый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-05-15",
+    "image": "/images/goods/band8-green.jpg",
+    "description": "Лёгкий фитнес-браслет с AMOLED-экраном, мониторингом сна и пульса и более чем 100 режимами тренировок.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "1.47\" AMOLED, 194x368 Пикс"
+      },
+      {
+        "name": "Защита",
+        "value": "5 ATM"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 14 дней"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Фитнес-браслет HUAWEI Band 8 (ASK-B19) черный",
+    "price": 2299,
+    "rating": 4.7,
+    "popularity": 1650,
+    "type": "Фитнес браслеты",
+    "color": "Черный",
+    "isNew": false,
+    "isHit": true,
+    "createdAt": "2024-05-12",
+    "image": "/images/goods/band8-black.jpg",
+    "description": "Лёгкий фитнес-браслет с AMOLED-экраном, мониторингом сна и пульса и более чем 100 режимами тренировок.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "1.47\" AMOLED, 194x368 Пикс"
+      },
+      {
+        "name": "Защита",
+        "value": "5 ATM"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 14 дней"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Наушники True Wireless HUAWEI FreeBuds SE 2 T0016 белые",
+    "price": 2990,
+    "rating": 4.5,
+    "popularity": 1890,
+    "type": "Наушники",
+    "color": "Белый",
+    "isNew": false,
+    "isHit": true,
+    "createdAt": "2024-05-09",
+    "image": "/images/goods/freebuds-white.jpg",
+    "description": "Лёгкие TWS-наушники с автономностью до 40 часов с кейсом, быстрой зарядкой и защитой от брызг IP54.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 9 ч, с кейсом до 40 ч"
+      },
+      {
+        "name": "Связь",
+        "value": "Bluetooth 5.3"
+      },
+      {
+        "name": "Защита",
+        "value": "IP54"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Наушники True Wireless HUAWEI FreeBuds SE 2 T0016 синие",
+    "price": 2990,
+    "rating": 4.4,
+    "popularity": 1020,
+    "type": "Наушники",
+    "color": "Голубой",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-05-06",
+    "image": "/images/goods/freebuds-blue.jpg",
+    "description": "Лёгкие TWS-наушники с автономностью до 40 часов с кейсом, быстрой зарядкой и защитой от брызг IP54.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 9 ч, с кейсом до 40 ч"
+      },
+      {
+        "name": "Связь",
+        "value": "Bluetooth 5.3"
+      },
+      {
+        "name": "Защита",
+        "value": "IP54"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Наушники True Wireless HUAWEI FreeBuds SE 2 T0016 черные",
+    "price": 2990,
+    "rating": 4.6,
+    "popularity": 1310,
+    "type": "Наушники",
+    "color": "Черный",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-05-03",
+    "image": "/images/goods/freebuds-black.jpg",
+    "description": "Лёгкие TWS-наушники с автономностью до 40 часов с кейсом, быстрой зарядкой и защитой от брызг IP54.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 9 ч, с кейсом до 40 ч"
+      },
+      {
+        "name": "Связь",
+        "value": "Bluetooth 5.3"
+      },
+      {
+        "name": "Защита",
+        "value": "IP54"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Видеокамера для блогера DJI Action 2 Dual-Screen Combo (CP.OS.00000183.01)",
+    "price": 38990,
+    "rating": 4.7,
+    "popularity": 420,
+    "type": "Камеры",
+    "color": "Серый",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-06-09",
+    "image": "/images/goods/dji-action2.jpg",
+    "description": "Модульная экшн-камера с двумя экранами, съёмкой 4K/120 fps и стабилизацией RockSteady 2.0.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Видео",
+        "value": "4K, 120 кадров/с"
+      },
+      {
+        "name": "Экран",
+        "value": "1.76\" OLED, сенсорный"
+      },
+      {
+        "name": "Защита",
+        "value": "водонепроницаемость до 10 м"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Микрофон Barn&Hollis LM01C с разъемом Type-C (УТ000029447)",
+    "price": 1290,
+    "rating": 4.2,
+    "popularity": 360,
+    "type": "Аксессуары",
+    "color": "Черный",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-06-06",
+    "image": "/images/goods/mic-barn.jpg",
+    "description": "Беспроводной петличный микрофон для смартфона с разъёмом Type-C — для стримов, интервью и блогов.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "6 месяцев"
+      },
+      {
+        "name": "Разъём",
+        "value": "USB Type-C"
+      },
+      {
+        "name": "Дальность",
+        "value": "до 20 м"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 6 ч"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Чехол-подвеска Red Line для Airtag силиконовый с карабином, красный",
+    "price": 590,
+    "rating": 4.3,
+    "popularity": 720,
+    "type": "Аксессуары",
+    "color": "Красный",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-04-24",
+    "image": "/images/goods/airtag-red.jpg",
+    "description": "Мягкий силиконовый чехол-брелок для Apple AirTag с прочным карабином: метка не потеряется на ключах или рюкзаке.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "3 месяца"
+      },
+      {
+        "name": "Материал",
+        "value": "силикон, металл"
+      },
+      {
+        "name": "Совместимость",
+        "value": "Apple AirTag"
+      },
+      {
+        "name": "Крепление",
+        "value": "карабин"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Чехол-подвеска Red Line для Airtag силиконовый с карабином, белый",
+    "price": 590,
+    "rating": 4.1,
+    "popularity": 540,
+    "type": "Аксессуары",
+    "color": "Белый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-04-21",
+    "image": "/images/goods/airtag-white.jpg",
+    "description": "Мягкий силиконовый чехол-брелок для Apple AirTag с прочным карабином: метка не потеряется на ключах или рюкзаке.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "3 месяца"
+      },
+      {
+        "name": "Материал",
+        "value": "силикон, металл"
+      },
+      {
+        "name": "Совместимость",
+        "value": "Apple AirTag"
+      },
+      {
+        "name": "Крепление",
+        "value": "карабин"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Чехол-подвеска Red Line для Airtag силиконовый с карабином, серый",
+    "price": 590,
+    "rating": 4.4,
+    "popularity": 480,
+    "type": "Аксессуары",
+    "color": "Серый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-04-18",
+    "image": "/images/goods/airtag-gray.jpg",
+    "description": "Мягкий силиконовый чехол-брелок для Apple AirTag с прочным карабином: метка не потеряется на ключах или рюкзаке.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "3 месяца"
+      },
+      {
+        "name": "Материал",
+        "value": "силикон, металл"
+      },
+      {
+        "name": "Совместимость",
+        "value": "Apple AirTag"
+      },
+      {
+        "name": "Крепление",
+        "value": "карабин"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Чехол-подвеска Red Line для Airtag силиконовый с карабином, желтый",
+    "price": 590,
+    "rating": 4.8,
+    "popularity": 990,
+    "type": "Аксессуары",
+    "color": "Желтый",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-05-25",
+    "image": "/images/goods/airtag-yellow.jpg",
+    "description": "Мягкий силиконовый чехол-брелок для Apple AirTag с прочным карабином: метка не потеряется на ключах или рюкзаке.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "3 месяца"
+      },
+      {
+        "name": "Материал",
+        "value": "силикон, металл"
+      },
+      {
+        "name": "Совместимость",
+        "value": "Apple AirTag"
+      },
+      {
+        "name": "Крепление",
+        "value": "карабин"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Умный ночник Sber \"Кошка\" оранжевый",
+    "price": 1990,
+    "rating": 4.6,
+    "popularity": 830,
+    "type": "Умный дом",
+    "color": "Оранжевый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-04-12",
+    "image": "/images/goods/night-cat.jpg",
+    "description": "Детский ночник-игрушка с голосовым управлением через Салют: мягкий свет, сказки и колыбельные.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "name": "Голосовой помощник",
+        "value": "Салют"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 8 ч"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Умный ночник Sber \"Космонавт\" голубой",
+    "price": 1990,
+    "rating": 4.7,
+    "popularity": 760,
+    "type": "Умный дом",
+    "color": "Голубой",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-05-19",
+    "image": "/images/goods/night-cosmo.jpg",
+    "description": "Детский ночник-игрушка с голосовым управлением через Салют: мягкий свет, сказки и колыбельные.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "name": "Голосовой помощник",
+        "value": "Салют"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 8 ч"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Умный ночник Sber \"Грибочек\" зеленый",
+    "price": 1990,
+    "rating": 4.5,
+    "popularity": 690,
+    "type": "Умный дом",
+    "color": "Зеленый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-04-06",
+    "image": "/images/goods/night-mushroom.jpg",
+    "description": "Детский ночник-игрушка с голосовым управлением через Салют: мягкий свет, сказки и колыбельные.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi, Bluetooth"
+      },
+      {
+        "name": "Голосовой помощник",
+        "value": "Салют"
+      },
+      {
+        "name": "Время работы",
+        "value": "до 8 ч"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Умная лампа Rubetek RL-3105",
+    "price": 990,
+    "rating": 4.0,
+    "popularity": 450,
+    "type": "Умный дом",
+    "color": "Белый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-04-03",
+    "image": "/images/goods/lamp-rubetek.jpg",
+    "description": "Светодиодная Wi-Fi лампа с цоколем GU10: 16 млн оттенков, сценарии и управление голосом.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Цоколь",
+        "value": "GU10"
+      },
+      {
+        "name": "Мощность",
+        "value": "5 Вт"
+      },
+      {
+        "name": "Связь",
+        "value": "Wi-Fi 2.4 ГГц"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Аппаратный ключ аутентификации Yubico YubiKey 5 NFC",
+    "price": 7990,
+    "rating": 4.9,
+    "popularity": 640,
+    "type": "Безопасность",
+    "color": "Черный",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-03-31",
+    "image": "/images/goods/yubikey5.jpg",
+    "description": "Аппаратный ключ для двухфакторной аутентификации по стандартам FIDO2 и U2F — защита аккаунтов от фишинга.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Интерфейс",
+        "value": "USB-A, NFC"
+      },
+      {
+        "name": "Протоколы",
+        "value": "FIDO2, U2F"
+      },
+      {
+        "name": "Защита",
+        "value": "IP68"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Аппаратный криптокошелек Safepal S1 Pro Hardware Wallet",
+    "price": 8990,
+    "rating": 4.3,
+    "popularity": 210,
+    "type": "Безопасность",
+    "color": "Черный",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-05-07",
+    "image": "/images/goods/safepal.jpg",
+    "description": "Автономный аппаратный кошелёк с цветным экраном и камерой для QR-кодов — ключи никогда не покидают устройство.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "1.3\" IPS"
+      },
+      {
+        "name": "Связь",
+        "value": "QR-коды, без Wi-Fi и Bluetooth"
+      },
+      {
+        "name": "Аккумулятор",
+        "value": "400 мА·ч"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Очки виртуальной реальности Luazon home VR 2, смартфоны до 6,5\"",
+    "price": 790,
+    "rating": 3.8,
+    "popularity": 520,
+    "type": "Очки виртуальной реальности",
+    "color": "Белый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-03-25",
+    "image": "/images/goods/luazon-vr.jpg",
+    "description": "Простые VR-очки для смартфона: регулировка линз, мягкие накладки и удобное крепление.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "6 месяцев"
+      },
+      {
+        "name": "Экран смартфона",
+        "value": "до 6.5\""
+      },
+      {
+        "name": "Угол обзора",
+        "value": "90°"
+      },
+      {
+        "name": "Регулировка",
+        "value": "межзрачковое расстояние, фокус"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Шлем виртуальной реальности Oculus Quest 2 128GB",
+    "price": 39990,
+    "rating": 4.7,
+    "popularity": 1490,
+    "type": "Очки виртуальной реальности",
+    "color": "Белый",
+    "isNew": false,
+    "isHit": true,
+    "createdAt": "2024-03-22",
+    "image": "/images/goods/oculus-quest2.jpg",
+    "description": "Популярный автономный VR-шлем: огромная библиотека игр, трекинг рук и подключение к ПК.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Экран",
+        "value": "1832x1920 Пикс на глаз"
+      },
+      {
+        "name": "Процессор",
+        "value": "Qualcomm Snapdragon XR2"
+      },
+      {
+        "name": "Память",
+        "value": "128 ГБ"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Умный чемодан-скутер Airwheel SE3 серый",
+    "price": 74990,
+    "rating": 4.4,
+    "popularity": 180,
+    "type": "Электротранспорт",
+    "color": "Серый",
+    "isNew": true,
+    "isHit": false,
+    "createdAt": "2024-04-28",
+    "image": "/images/goods/airwheel-gray.jpg",
+    "description": "Чемодан, на котором можно ехать: электромотор, скорость до 13 км/ч и съёмный аккумулятор, разрешённый к перевозке в самолёте.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Скорость",
+        "value": "до 13 км/ч"
+      },
+      {
+        "name": "Запас хода",
+        "value": "до 10 км"
+      },
+      {
+        "name": "Объём",
+        "value": "26 л"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Умный чемодан-скутер Airwheel SE3 черный",
+    "price": 74990,
+    "rating": 4.5,
+    "popularity": 230,
+    "type": "Электротранспорт",
+    "color": "Черный",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-03-16",
+    "image": "/images/goods/airwheel-black.jpg",
+    "description": "Чемодан, на котором можно ехать: электромотор, скорость до 13 км/ч и съёмный аккумулятор, разрешённый к перевозке в самолёте.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Скорость",
+        "value": "до 13 км/ч"
+      },
+      {
+        "name": "Запас хода",
+        "value": "до 10 км"
+      },
+      {
+        "name": "Объём",
+        "value": "26 л"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Дыхательный тренажер O2in Pro Violet",
+    "price": 3990,
+    "rating": 4.1,
+    "popularity": 260,
+    "type": "Здоровье",
+    "color": "Фиолетовый",
+    "isNew": false,
+    "isHit": false,
+    "createdAt": "2024-03-13",
+    "image": "/images/goods/o2in.jpg",
+    "description": "Тренажёр для дыхательных мышц: повышает выносливость спортсменов и помогает восстановиться после болезней.",
+    "specs": [
+      {
+        "name": "Гарантия",
+        "value": "1 год"
+      },
+      {
+        "name": "Уровни нагрузки",
+        "value": "6 регулируемых уровней"
+      },
+      {
+        "name": "Материал",
+        "value": "медицинский силикон"
+      },
+      {
+        "name": "Вес",
+        "value": "75 г"
+      }
+    ]
+  }
+]

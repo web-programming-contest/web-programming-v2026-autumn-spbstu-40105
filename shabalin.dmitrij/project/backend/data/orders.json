@@ -1,0 +1,95 @@
+[
+  {
+    "id": 405674,
+    "userId": 1,
+    "createdAt": "2024-02-12T12:10:00.000Z",
+    "items": [
+      {
+        "id": 30,
+        "name": "Чехол-подвеска Red Line для Airtag силиконовый с карабином, желтый",
+        "price": 590,
+        "quantity": 1
+      },
+      {
+        "id": 34,
+        "name": "Умная лампа Rubetek RL-3105",
+        "price": 710,
+        "quantity": 1
+      }
+    ],
+    "totalCount": 2,
+    "totalPrice": 1300,
+    "phone": "+7 (900) 000-00-00",
+    "email": "",
+    "delivery": "pickup",
+    "address": "",
+    "payment": "cash",
+    "packaging": false,
+    "pickupCode": "339563",
+    "receivedAt": "2024-02-12T18:00:00.000Z"
+  },
+  {
+    "id": 436789,
+    "userId": 1,
+    "createdAt": "2024-03-01T15:30:00.000Z",
+    "items": [
+      {
+        "id": 16,
+        "name": "Смартфон Samsung Galaxy A55 5G 256 ГБ черный",
+        "price": 42999,
+        "quantity": 1
+      },
+      {
+        "id": 22,
+        "name": "Наушники True Wireless HUAWEI FreeBuds SE 2 T0016 белые",
+        "price": 2990,
+        "quantity": 1
+      },
+      {
+        "id": 21,
+        "name": "Фитнес-браслет HUAWEI Band 8 (ASK-B19) черный",
+        "price": 2299,
+        "quantity": 1
+      },
+      {
+        "id": 6,
+        "name": "Умная колонка Яндекс Станция Лайт с Алисой на YaGPT, 5 Вт, розовая",
+        "price": 6090,
+        "quantity": 1
+      }
+    ],
+    "totalCount": 4,
+    "totalPrice": 54378,
+    "phone": "+7 (900) 000-00-00",
+    "email": "",
+    "delivery": "delivery",
+    "address": "Санкт-Петербург, Невский пр., д. 1",
+    "payment": "card",
+    "packaging": true,
+    "pickupCode": "993908",
+    "receivedAt": "2024-03-01T18:00:00.000Z"
+  },
+  {
+    "id": 567800,
+    "userId": 1,
+    "createdAt": "2024-04-28T09:45:00.000Z",
+    "items": [
+      {
+        "id": 35,
+        "name": "Аппаратный ключ аутентификации Yubico YubiKey 5 NFC",
+        "price": 6990,
+        "quantity": 1
+      }
+    ],
+    "totalCount": 1,
+    "totalPrice": 6990,
+    "phone": "+7 (900) 000-00-00",
+    "email": "",
+    "delivery": "pickup",
+    "address": "",
+    "payment": "card",
+    "packaging": false,
+    "pickupCode": "158176",
+    "receivedAt": "2024-04-28T18:00:00.000Z"
+  }
+]
