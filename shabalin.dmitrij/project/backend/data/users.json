@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "login": "user",
+    "name": "Покупатель",
+    "passwordHash": "d8be417da598ea0b09f545f9ffe4c7b0a7f5921760f3a7aa2e5634d65895227b",
+    "salt": "gadget-hub"
+  }
+]

@@ -1,0 +1,90 @@
+.catalog {
+  padding: 67px 0 80px;
+}
+
+.catalog__title {
+  scroll-margin-top: 100px;
+}
+
+.catalog__layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.catalog__list {
+  width: 922px;
+}
+
+.catalog__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 286px);
+  column-gap: 32px;
+  row-gap: 64px;
+}
+
+.catalog__pagination {
+  margin-top: 64px;
+}
+
+.catalog__empty {
+  padding: 96px 0;
+  text-align: center;
+}
+
+.catalog__empty-title {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.catalog__empty-text {
+  margin: 12px 0 32px;
+  color: var(--text-normal);
+}
+
+/* Фильтры */
+.filters {
+  width: 286px;
+}
+
+.filters__group {
+  margin: 0;
+  padding: 0;
+  border: none;
+  min-width: 0;
+}
+
+.filters__group + .filters__group {
+  margin-top: 36px;
+}
+
+.filters__title {
+  padding: 0;
+  margin-bottom: 18px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.filters__title--price {
+  margin-bottom: 16px;
+}
+
+.filters__options {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.filters__actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 32px;
+}
+
+.filters__show {
+  width: 139px;
+}

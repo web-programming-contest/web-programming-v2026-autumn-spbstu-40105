@@ -1,0 +1,36 @@
+.carousel {
+  position: relative;
+  width: 922px;
+}
+
+.carousel__viewport {
+  overflow: hidden;
+  /* запас сверху/снизу, чтобы не обрезались бейджи */
+  padding: 4px 0;
+  margin: -4px 0;
+}
+
+.carousel__track {
+  display: flex;
+  gap: 32px;
+  will-change: transform;
+}
+
+.carousel__item {
+  flex: none;
+  width: 286px;
+}
+
+.carousel__arrow {
+  position: absolute;
+  top: 140px;
+  z-index: 1;
+}
+
+.carousel__arrow--prev {
+  left: -52px;
+}
+
+.carousel__arrow--next {
+  right: -66px;
+}
