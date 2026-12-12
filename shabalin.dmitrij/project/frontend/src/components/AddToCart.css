@@ -1,0 +1,18 @@
+.add-to-cart {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.add-to-cart .btn--blue {
+  min-width: 174px;
+}
+
+.add-to-cart .btn--pink {
+  width: 130px;
+  padding: 0 12px;
+}
+
+.add-to-cart .qty__value {
+  min-width: 52px;
+}

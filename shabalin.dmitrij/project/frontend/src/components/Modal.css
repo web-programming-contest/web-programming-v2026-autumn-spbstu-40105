@@ -1,0 +1,88 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 80px 20px;
+  overflow-y: auto;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.modal {
+  position: relative;
+  margin: auto 0;
+  width: 556px;
+  padding: 48px 56px 56px;
+  border-radius: 40px;
+  background: var(--white);
+  outline: none;
+}
+
+.modal__close {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  outline: none;
+  transition: background-color 0.15s;
+}
+
+.modal__close::before,
+.modal__close::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 4px;
+  height: 25px;
+  margin: -12.5px 0 0 -2px;
+  border-radius: 2px;
+  background: var(--line);
+  transform: rotate(45deg);
+  transition: background-color 0.15s;
+}
+
+.modal__close::after {
+  transform: rotate(-45deg);
+}
+
+.modal__close:hover::before,
+.modal__close:hover::after {
+  background: var(--blue);
+}
+
+.modal__close:focus-visible {
+  box-shadow: 0 0 0 2px var(--blue-light);
+}
+
+/* Простые окна-диалоги: подтверждение, ошибка, успех */
+.dialog__icon {
+  margin-bottom: 16px;
+}
+
+.dialog__title {
+  padding-right: 24px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.dialog__text {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-normal);
+}
+
+.dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin-top: 32px;
+}

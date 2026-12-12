@@ -1,0 +1,142 @@
+.pickup-page {
+  padding: 67px 0 80px;
+  background: var(--bg-soft);
+}
+
+.pickup-page__lead {
+  max-width: 760px;
+  margin-top: 16px;
+  color: var(--text-normal);
+}
+
+.pickup-page__grid {
+  display: grid;
+  grid-template-columns: 1fr 392px;
+  gap: 32px;
+  margin-top: 32px;
+  align-items: start;
+}
+
+.scan__title {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.scan__viewport {
+  position: relative;
+  height: 400px;
+  margin-top: 24px;
+  border-radius: 20px;
+  background: var(--blue-dark);
+  overflow: hidden;
+}
+
+.scan__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scan__placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: var(--blue-pale);
+  text-align: center;
+}
+
+.scan__frame,
+.scan__target {
+  width: 200px;
+  height: 200px;
+  border-radius: 24px;
+  border: 4px dashed var(--blue-light);
+}
+
+.scan__target {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: -100px 0 0 -100px;
+  border: 4px solid var(--green);
+  box-shadow: 0 0 0 999px rgba(12, 54, 138, 0.35);
+}
+
+.scan__error {
+  margin-top: 12px;
+  color: var(--pink);
+}
+
+.scan__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.manual__form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.manual__form .field {
+  width: 100%;
+}
+
+.pickup-result {
+  margin-top: 32px;
+}
+
+.pickup-result--ok {
+  background: #d6fbee;
+}
+
+.pickup-result--error {
+  background: #ffe3f4;
+}
+
+.pickup-result__title {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.pickup-result--ok .pickup-result__title {
+  color: #00865a;
+}
+
+.pickup-result--error .pickup-result__title {
+  font-size: 20px;
+  color: #c0308a;
+}
+
+.pickup-result__meta {
+  margin-top: 8px;
+  color: var(--text-normal);
+}
+
+.pickup-result__items {
+  margin-top: 16px;
+}
+
+.pickup-result__items li {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 10px 0;
+  border-top: 1px solid rgba(0, 134, 90, 0.2);
+}
+
+.pickup-result__hint {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--text-normal);
+}

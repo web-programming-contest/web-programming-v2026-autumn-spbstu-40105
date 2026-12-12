@@ -1,0 +1,144 @@
+:root {
+  /* Цвета из UI-кита */
+  --blue: #115efb;
+  --blue-dark: #0c368a;
+  --blue-light: #84adff;
+  --blue-pale: #b7ceff;
+  --pink: #ff60c3;
+  --pink-dark: #d23e9c;
+  --pink-light: #f7a8da;
+  --green: #00e398;
+  --yellow: #ffec41;
+  --star: #ffd92e;
+  --text-dark: #000000;
+  --text-normal: #484848;
+  --text-light: #7b7b7b;
+  --text-ultralight: #b9b9b9;
+  --line: #aebddb;
+  --field: #e4e7eb;
+  --bg-soft: #f3f6fa;
+  --bg-card: #eceff3;
+  --bg-gray: #f5f5f5;
+  --white: #ffffff;
+
+  --container: 1240px;
+  --radius: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 1300px;
+  font-family: 'Rubik', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-dark);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.container {
+  width: var(--container);
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Многоточие при переполнении: 1 и 2 строки */
+.ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.page-loader,
+.page-error {
+  padding: 120px 0;
+  text-align: center;
+  color: var(--text-normal);
+}
+
+.page-error {
+  color: var(--pink);
+}
